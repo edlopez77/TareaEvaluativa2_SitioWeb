@@ -1,0 +1,264 @@
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+/* CSS estilos comunes*/
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+
+
+/* Estilo cabecera*/
+header {
+  font-family: "Times New Roman", serif;
+  text-align: center;
+  background-color: #eae4dc;
+  padding: 20px;
+  border-bottom: 2px solid #b8a890;
+}
+
+
+/* Estilo cuerpo */
+body {
+  display: flex;
+  flex-direction: column;
+  /* altura minima (100% de la altura de la ventana */
+  min-height: 100vh;
+ font-family: Georgia, "Times New Roman", serif;
+  background-color: #faf9f6;
+  color: #2b2b2b;
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces del menú */
+nav a {
+  font-size: 130%;
+  color: #4a3f35;
+  text-decoration: none;
+  font-weight: bold;
+  
+  width: 250px;
+  height: 100%;
+
+  border: 2px solid #b8a890;
+  border-radius: 8px;
+  /* Sombra alrededor del enlace */
+  box-shadow: 0 2px 8px black; 
+  padding: 30px;
+  
+
+}
+
+nav a:hover {
+  font-size: 140%;
+  color: blue;
+  text-decoration: underline;
+  
+}
+
+/* Pie de página */
+footer {
+  /* empuja el <footer> hacia el final de la pantala */
+  padding: 10px;
+  background-color: #eae4dc;
+  border-top: 2px solid #b8a890;
+}
+
+footer p {
+  font-size: 80%;
+  text-align: center;
+  font-style: italic;
+}
+
+
+h1 {
+  text-align: center;
+  font-size: 300%;
+}
+
+.enlaces {
+    display: inline-flex;
+    width: 60%;
+    padding: 0 1%;
+    align-items: center;
+    align-content: center;
+    justify-content: space-between;
+    /* Evita que el texto de un enlace pase a otra línea */
+    white-space: nowrap;
+  
+}
+
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+/* CSS pagina inicio*/
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+.inicio-main {
+  height: 500px;
+  display: flex
+}
+
+.inicio-img {
+  border: 10px ridge #b8a890;
+  width: 480px;
+  height: 480px;
+}
+.inicio-presentacion {
+  border: 10px ridge #b8a890;
+  width: 1410px;
+  height: 280px;
+
+  font-size: 200%;
+  text-align: left;
+  font-style: italic;
+  line-height: 1.8;
+  padding: 100px;
+
+}
+
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+/* CSS comun a noticias y recomendaciones [libros]*/
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+
+.noticias-lista, .recomendaciones-lista {
+  display: flex;
+  flex-direction: column;
+  /* Separación entre filas */
+  gap: 20px; 
+  margin-top: 100px;
+  margin-right: 250px;
+  margin-bottom: 100px;
+  margin-left: 350px;
+}
+
+.recomendaciones-portada, .iconos {
+  width: 100px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.noticias, .recomendaciones {
+  display: grid;
+  grid-template-columns: 120px 1fr 500px;
+  align-items: center;
+  gap: 20px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 16px;
+}
+
+.noticias-descripcion, .recomendaciones-descripcion {
+  font-size: 140%;
+  text-align: center; 
+  margin-top: 0px;
+  margin-right: 10px;
+  margin-bottom: 0px;
+  margin-left: 20px;
+}
+
+.noticias-enlace, .recomendaciones-enlace {
+  font-size: 110%;
+  color: black;
+  text-align: center;
+  /*text-decoration: none;*/
+  font-weight: bold;
+  margin-top: 0px;
+  margin-right: 10px;
+  margin-bottom: 0px;
+  margin-left: 20px;
+} 
+
+.noticias-enlace a:hover, .recomendaciones-enlace a:hover { 
+  font-size: 120%;
+  color: blue;
+  text-decoration: underline;
+}
+
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+/* CSS pagina contacto*/
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+
+.contato-main {
+  height: 550px;
+  display: flex
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 500px;
+  margin: 0 auto;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-right: opx;
+  padding-left: 0px;
+}
+
+form p {
+  font-size: 140%;
+  font-weight: bold;
+  margin: 5px;
+}
+
+form input, textarea {
+  font-size: 120%;
+  font-style: italic;
+  margin: 5px; 
+}
+
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+/* CSS pagina Libros*/
+/*------------------------------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------------------------------*/
+
+.libros-main {
+  height: 800px;
+  display: flex
+}
+
+.libros-img {
+  border: 10px ridge #b8a890;
+  width: 480px;
+  height: 700px;
+}
+
+.libros-descripcion {
+  font-size: 140%;
+  text-align: left; 
+  padding-top: 100px;
+  padding-right: 100px;
+  padding-bottom: 100px;
+  padding-left: 100px;
+}
+
+.nav-libros a {
+  color: #4a3f35;
+  text-decoration: none;
+  font-weight: bold;
+  
+  /*width: 250px;
+  height: 100%;*/
+
+  border: 2px solid #b8a890;
+  border-radius: 8px;
+  /* Sombra alrededor del enlace */
+  box-shadow: 0 2px 8px black; 
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.nav-libros a:hover {
+  color: blue;
+  text-decoration: underline;
+  
+}
+
+.article-libros {
+  margin-bottom: 60px;
+}
+
